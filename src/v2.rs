@@ -761,6 +761,11 @@ impl EszipV2 {
     self.npm_snapshot.take()
   }
 
+  /// Gets the npm resolution snapshot from the eszip.
+  pub fn npm_snapshot(&self) -> &Option<ValidSerializedNpmResolutionSnapshot> {
+    &self.npm_snapshot
+  }
+
   /// Configure the hash function with which to checksum the source of the modules
   ///
   /// Defaults to `[Checksum::NoChecksum]`.
